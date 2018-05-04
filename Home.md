@@ -12,4 +12,5 @@ As Stradigi AI time series group we would like to have state of the art algorith
 * Provide a configurable pipeline that can forecast sales using any of the 2 structured data sets.
 
 ## SPECIFICATIONS
+
 Blocks for a general pipeline
